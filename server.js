@@ -153,7 +153,7 @@ async function api(req, res, p) {
 // ---------- статика ----------
 // До кожної HTML-сторінки звіту автоматично підключається annotations.js,
 // тож новий index.html можна просто покласти замість старого.
-const INJECT = '<link rel="stylesheet" href="/annotations.css"><script src="/annotations.js" defer></script>';
+const INJECT = '<link rel="stylesheet" href="/annotations.css"><script src="/annotations.js" defer></script><script src="/clusters.js" defer></script>';
 
 function serveStatic(req, res, p) {
   if (p.endsWith('/')) p += 'index.html';
